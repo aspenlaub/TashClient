@@ -41,8 +41,8 @@
     <EmbeddedResource Include="Connected Services\Tash OData Service\Tash OData ServiceCsdl.xml" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Dvin" Version="2.0.2693.506" />
-    <PackageReference Include="Microsoft.Extensions.ObjectPool" Version="11.0.0" />
+    <PackageReference Include="Dvin" Version="2.0.2694.1198" />
+    <PackageReference Include="Microsoft.Extensions.ObjectPool" Version="11.0.1" />
     <PackageReference Include="Microsoft.OData.Client" Version="9.1.0" />
     <PackageReference Include="Microsoft.OData.Core" Version="9.1.0" />
     <PackageReference Include="Microsoft.OData.Edm" Version="9.1.0" />
